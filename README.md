@@ -15,8 +15,8 @@ This is a solution to the [FAQ accordion challenge on Frontend Mentor](https://w
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: [https://github.com/BLUETOID/FM-FAQ-accordion](https://your-solution-url.com)
+- Live Site URL: [https://bluetoid.github.io/FM-FAQ-accordion/](https://your-live-site-url.com)
 
 
 
