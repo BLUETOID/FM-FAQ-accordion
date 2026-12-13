@@ -42,8 +42,10 @@ body {
   width: 35px;
 }
 
-.questions-txt:hover {
+.answer-img:hover .questions-txt,
+.answer-img:focus-visible .questions-txt {
   cursor: pointer;
+  color: var(--Purple600);
 }
 
 .answer-txt {
@@ -102,4 +104,11 @@ hr {
 
 .faq-item.active .plus-img {
   display: none;
+}
+
+.answer-img {
+  background: none;
+  border: none;
+  width: 100%;
+  text-align: left;
 }
