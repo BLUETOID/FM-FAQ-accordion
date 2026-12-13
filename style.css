@@ -47,11 +47,14 @@ body {
 }
 
 .answer-txt {
-  display: none;
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
   color: var(--Purple600);
-  margin-bottom: 20px;
+  margin-bottom: 0;
   font-size: 14px;
   line-height: 1.4;
+  transition: max-height 0.3s ease, opacity 0.3s ease, margin-bottom 0.5s ease;
 }
 
 .img-faq {
@@ -88,7 +91,9 @@ hr {
 }
 
 .faq-item.active .answer-txt {
-  display: block;
+  max-height: 500px;
+  opacity: 1;
+  margin-bottom: 20px;
 }
 
 .faq-item.active .minus-img {
